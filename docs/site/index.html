@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caluni</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">Caluni</a>
+      <nav>
+        <a href="#overview">Overview</a>
+        <a href="#demo">Demo</a>
+        <a href="#postmortem">Postmortem</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <h1>Caluni</h1>
+        <p class="tagline">Even we can do better than Aurora</p>
+      </div>
+    </section>
+
+    <!-- overview -->
+    <section id="overview">
+      <div class="container">
+        <h2>Overview</h2>
+
+        <h3>Vision</h3>
+        <p>The University Calendar Application (Caluni) will be used by students to plan and track
+          curricular activities throughout the course of their academic career. Similar to the "week at
+          a glance" pages in course management systems, Caluni will provide an overview of courses and events pertinent
+          to individual students on a daily, weekly, monthly, and semesters basis.</p>
+
+        <h3>Intended Users</h3>
+        <p>This system is designed for use by students. It will allow them to add course information including lecture
+          times, test time/locations, instructor information, and more. This will allow for students to browse upcoming
+          events, add them to their personal calendars, and visit external sites for details/tickets (when applicable).
+        </p>
+
+        <h3>Major Features</h3>
+        <div class="grid">
+          <div class="card">
+            <h4>Login</h4>
+            <p>Create an account and sign in to get your own schedule, saved between sessions so it's there every time
+              you open the app.</p>
+          </div>
+          <div class="card">
+            <h4>Course Search</h4>
+            <p>Find University of Manitoba courses by code or name, then add a section to your schedule. Caluni warns
+              you if it overlaps with something you already have.</p>
+          </div>
+          <div class="card">
+            <h4>Calendar</h4>
+            <p>See your schedule by week, month or semester. You can also open the day at a glance view which provides
+              your schedule for the day and course descriptions.</p>
+          </div>
+        </div>
+
+        <h3>Team</h3>
+        <div class="grid">
+          <div class="card member">
+            <img class="headshot" src="media/jascha.jpg" alt="Team Member 1">
+            <h4>Jascha Petersen</h4>
+            <ul>
+              <li>Database Architecture</li>
+              <li>Persistence Documentation</li>
+              <li>Persistence Implementation</li>
+              <li>Persistence Testing</li>
+              <li>Video Walkthrough</li>
+            </ul>
+          </div>
+          <div class="card member">
+            <img class="headshot" src="media/placeholder.jpg" alt="Team Member 2">
+            <h4>Ayomide Ayoola</h4>
+            <ul>
+              <li>Course Search UI</li>
+              <li>UI/Logic Interaction</li>
+              <li>UI Logic</li>
+            </ul>
+          </div>
+          <div class="card member">
+            <img class="headshot" src="media/yun.jpg" alt="Team Member 3">
+            <h4>Yunwhan Kim</h4>
+            <ul>
+              <li>Calender/Schedule UI</li>
+              <li>Registration UI</li>
+              <li>UI Testing (Espresso)</li>
+            </ul>
+          </div>
+          <div class="card member">
+            <img class="headshot" src="media/placeholder.jpg" alt="Team Member 4">
+            <h4>Jahan Bajwa</h4>
+            <ul>
+              <li>UI Implementation</li>
+              <li>UI Logic</li>
+              <li>Calendar Schedule Logic</li>
+              <li>Exception handling</li>
+            </ul>
+          </div>
+          <div class="card member">
+            <img class="headshot" src="media/patrick.jpg" alt="Team Member 5">
+            <h4>Patrick Chauhari</h4>
+            <ul>
+              <li>Unit Testing</li>
+              <li>End-to-end Testing</li>
+              <li>Feature tracking</li>
+              <li>Story tracking</li>
+            </ul>
+          </div>
+          <div class="card member">
+            <img class="headshot" src="media/sasha.jpeg" alt="Team Member 6">
+            <h4>Sasha Morton-Salmon</h4>
+            <ul>
+              <li>Login Logic</li>
+              <li>Search Logic</li>
+              <li>UI design</li>
+              <li>Model Architecture</li>
+              <li>Services/ Dependency Wiring</li>
+              <li>Final Presentation Site</li>
+              <li>Documentation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- product demonstration -->
+    <section id="demo" class="alt">
+      <div class="container">
+        <h2>Demonstration</h2>
+
+        <div class="video">
+          <video controls preload="metadata">
+            <source src="media/demo.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="https://youtu.be/-c9TLi_qXLc">Watch it on YouTube.</a>
+          </video>
+        </div>
+
+        <h3>Primary User Flows</h3>
+        <ol class="flows">
+          <li>
+            <strong>Create an account and log in</strong>
+            <ol>
+              <li>Open Caluni and tap <em>Register</em>.</li>
+              <li>Enter your first name, last name, username, email and password.</li>
+              <li>Once registered, you are automatically logged in. Next time, just log in with your username
+                and password.
+              </li>
+            </ol>
+          </li>
+          <li>
+            <strong>Find a course and add it to your schedule</strong>
+            <ol>
+              <li>From the calendar page, tap <em>Course Search</em>.</li>
+              <li>Search by course code (e.g. "COMP 3350", "comp" or "3350") or by course name (fuzzy).</li>
+              <li>Browse the results and tap the <em>+</em> on the course you want, then again on the section(s) you are
+                registered for.</li>
+            </ol>
+          </li>
+          <li>
+            <strong>Check your schedule</strong>
+            <ol>
+              <li>From anywhere in the app, tap <em>Calendar</em> in the bottom left of the menu bar.</li>
+              <li>Switch between the <em>Day</em>, <em>Week</em>, <em>Month</em> and <em>Semester</em> tabs.</li>
+              <li>Use the arrows to move to the previous or next period, or tap a date in the month view to jump to that
+                day.</li>
+            </ol>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Postmortem -->
+    <section id="postmortem">
+      <div class="container">
+        <h2>Postmortem</h2>
+        <p>So much happened during the 12 week development of Caluni. As a team we had our ups and down, but, at the end
+          of the day, each of us learned something different in order to complete his project. The one common lesson we
+          all shared was how to work together as a team.</p>
+
+        <div class="grid two">
+          <div class="card">
+            <h4>Strengths</h4>
+            <ul>
+              <li>Idea Creation</li>
+              <li>Problem Solving</li>
+              <li>Documentation</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Weaknesses</h4>
+            <ul>
+              <li>Planning</li>
+              <li>Testing</li>
+              <li>Consistency</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>Iteration 2 Improvement Areas</h3>
+        <dl>
+          <dt>What changed?</dt>
+          <dd>We planned for a more reasonable feature list, and worked out any possible dependency chain issues ahead
+            of time.</dd>
+          <dt>Was the improvement successful?</dt>
+          <dd>Yes. We completed work at a much more even pace throughout iteration 3 and each had a better idea of what
+            everyone one else was doing at any given time.</dd>
+          <dt>What evidence supports that?</dt>
+          <dd>The fact that we finished almost everything before saturday is the biggest piece of tangible evidence for
+            these improvements. We spent most of the friday just cleaning the repo.</dd>
+        </dl>
+
+        <h3>Distribution of Effort Across Layers</h3>
+        <p>The distribution of total required effort across layers was different. We solved this problem by assigning
+          more manpower towards those layers. In particular the UI layer required the most attention. In response, we
+          had 3 group members working on UI in some capacity.</p>
+
+        <h3>Lessons Learned About Teamwork and Large Projects</h3>
+        <p>The biggest lesson we learned in this regard is that regular communication is imperative to success. As the
+          project went on, the more frequent our communication became. As a result, our output got better towards the
+          end of the term.</p>
+
+        <h3>What We Would Change if We Started Over</h3>
+        <p>We would scope our workload better. We started with feature set that was simply unattainable given the amount
+          of time we had for the course. If given the chance to start over, we would prioritize going in-depth on a
+          smaller group of features rather than trying to include more features. </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Caluni &middot; COMP 3350 &middot; Fall 2026</p>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp">
+
+    <ImageButton
+        android:id="@+id/btn_prev"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_prev_arrow"
+        android:contentDescription="Previous item"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="8dp"
+        android:backgroundTint="@color/caluni_background"
+        app:tint="@color/caluni_teal" />
+
+    <TextView
+        android:id="@+id/text_date_summary"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="October 25, 2023"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <ImageButton
+        android:id="@+id/btn_next"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_next_arrow"
+        android:contentDescription="Next item"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="8dp"
+        android:backgroundTint="@color/caluni_background"
+        app:tint="@color/caluni_teal" />
+
+    </LinearLayout>
+</LinearLayout>

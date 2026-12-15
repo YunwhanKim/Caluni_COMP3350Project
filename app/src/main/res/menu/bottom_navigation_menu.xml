@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_calendar"
+        android:title="@string/calendar"
+        android:icon="@drawable/ic_calendar"/>
+    <item
+        android:id="@+id/nav_search"
+        android:title="Course Search"
+        android:icon="@drawable/ic_search"/>
+    <item
+        android:id="@+id/nav_course_manager"
+        android:title="Course Manager"
+        android:icon="@drawable/ic_course_manager"/>
+
+</menu>

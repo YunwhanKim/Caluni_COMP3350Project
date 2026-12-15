@@ -1,0 +1,45 @@
+# Gradle files
+.gradle/
+build/
+.kotlin/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+
+# Android Studio
+captures/
+*.aab
+*.apk
+output-metadata.json
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+*.iml
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/build
+.externalNativeBuild
+.cxx
+
+# Android Profiling
+*.hprof
+
+# OS specific files
+.DS_Store
+
+# non-script files in the scripts folder
+scripts/*/*.csv
+scripts/*/*.xlsx
+scripts/*/*.~lock*
+scripts/*/.vscode/*
+docs/site/media/demo.mp4

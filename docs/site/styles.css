@@ -1,0 +1,205 @@
+:root {
+  --teal: #00665c;
+  --background: #ffffff;
+  --surface: #f8f6f1;
+  --text: #1c1b1a;
+  --muted: #5f5c57;
+  --border: #c4c4c4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--background);
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background: var(--teal);
+}
+
+/* offset content so it starts below the header */
+main {
+  padding-top: 3.5rem;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 3.5rem;
+}
+
+.site-header a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+nav a {
+  margin-left: 1.25rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  padding: 5rem 0;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 3rem;
+  color: var(--teal);
+}
+
+.tagline {
+  margin: 0.5rem 0 0;
+  font-size: 1.2rem;
+  color: var(--muted);
+}
+
+section {
+  padding: 3.5rem 0;
+}
+
+/* section.alt {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+} */
+
+h2 {
+  margin-top: 0;
+  font-size: 2rem;
+  color: var(--teal);
+}
+
+h3 {
+  margin-top: 2rem;
+}
+
+h4 {
+  margin: 0 0 0.5rem;
+}
+
+/* cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.grid.two {
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+.card {
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--teal);
+  border-radius: 8px;
+}
+
+.card p,
+.card ul {
+  margin: 0;
+}
+
+.member h4 {
+  text-align: center;
+}
+
+.headshot {
+  display: block;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 1rem;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--teal);
+}
+
+.video {
+  background: var(--text);
+  border-radius: 8px;
+}
+
+.video video {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  object-fit: contain;
+}
+
+.flows > li {
+  margin-bottom: 1rem;
+}
+
+.flows ol {
+  list-style: lower-alpha;
+  color: var(--muted);
+}
+
+/* postmortem */
+dt {
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+dd {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+footer {
+  padding: 2rem 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+  nav a {
+    margin-left: 0.75rem;
+  }
+
+  .hero h1 {
+    font-size: 2.25rem;
+  }
+}

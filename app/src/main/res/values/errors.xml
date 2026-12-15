@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="generic_error">something went wrong, please try again later</string>
+    <string name="email_format_error">incorrectly formatted email</string>
+    <string name="email_taken_error">This email is already registered</string>
+    <string name="login_invalid_credentials">Invalid login credentials. Try again</string>
+    <string name="field_required_error">This field is required</string>
+    <string name="username_taken_error">That username is already taken</string>
+    <string name="password_length_error">Password must be at least %1$d characters</string>
+</resources>
